@@ -72,19 +72,19 @@ export default function Navbar() {
           <ul className="flex flex-col gap-4 text-lg">
             <li>
               <Link href="/" onClick={() => setMenuOpen(false)}>
-                Home
+                Homeaaaaaaa
               </Link>
             </li>
 
             <li>
               <Link href="/facilities" onClick={() => setMenuOpen(false)}>
-                Facilities
+                Facilitiesaaaaaaaa
               </Link>
             </li>
 
             <li>
               <Link href="/info-wisata" onClick={() => setMenuOpen(false)}>
-                Info Wisata
+                Info Wisataaaaaa
               </Link>
             </li>
 
