@@ -90,19 +90,19 @@ export default function Navbar() {
 
             <li>
               <Link href="/reservasi" onClick={() => setMenuOpen(false)}>
-                Reservasi
+                Reservasiaaaaaaa
               </Link>
             </li>
 
             <li>
               <Link href="/pesanan" onClick={() => setMenuOpen(false)}>
-                Pesanan Saya
+                Pesanan Sayaaaaaaaa
               </Link>
             </li>
 
             <li>
               <Link href="/admin/login" onClick={() => setMenuOpen(false)}>
-                Login
+                Loginnnnnnnnn
               </Link>
             </li>
           </ul>
